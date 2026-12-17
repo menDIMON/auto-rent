@@ -79,7 +79,7 @@ export const cars: Car[] = [
     transmission: "Автомат",
     engine: "4.0л V8 TFSI, 600 л.с.",
     pricePerDay: 20500,
-    image: "https://sales-audi.ru/upload/rs6-avant/4.jpg",
+    image: "https://images.unsplash.com/photo-uk2F_at4nUQ?w=800&q=80&auto=format&fit=crop",
     category: "Премиум",
     seats: 5,
     popular: false,

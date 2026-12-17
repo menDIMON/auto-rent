@@ -1,2 +1,8 @@
-.next/
-node_modules/
+.env
+.env.*
+!.env.example
+autorent.db
+autorent.db-wal
+autorent.db-shm
+node_modules
+.next

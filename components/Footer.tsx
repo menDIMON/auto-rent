@@ -1,7 +1,6 @@
-"use client"
-
+"use client";
 import Link from "next/link";
-import { Car, Phone, Mail, MapPin, Star, Globe } from "lucide-react";
+import { Car, Phone, Mail, MapPin, Share2, Play } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -51,7 +50,7 @@ export default function Footer() {
               автопарке на любой вкус и бюджет.
             </p>
             <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
-              {[Star, Globe].map((Icon, i) => (
+              {[Share2, Play].map((Icon, i) => (
                 <a
                   key={i}
                   href="#"
